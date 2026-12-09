@@ -1,0 +1,19 @@
+{
+  "metric": "balanced_accuracy",
+  "final_model": "TF-IDF Title + Text / LinearSVC",
+  "final_params": {
+    "C": 3.0,
+    "class_weight": "balanced"
+  },
+  "selected_variant": "tuned",
+  "validation_scores": {
+    "first_split": 0.9642515173881051,
+    "second_split": 0.965255296690425,
+    "mean_score": 0.964753407039265
+  },
+  "neural_validation_score": 0.9407670552930544,
+  "neural_best_epoch": 15,
+  "training_rows": 39606,
+  "submission_rows": 2000,
+  "kaggle_score": null
+}
